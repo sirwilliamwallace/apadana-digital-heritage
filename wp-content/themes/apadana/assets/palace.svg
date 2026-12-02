@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780" role="img" aria-label="Stylised illustration of an ancient Persian columned palace">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#353b33"/><stop offset=".62" stop-color="#8e795b"/><stop offset="1" stop-color="#b09569"/></linearGradient>
+    <linearGradient id="stone" x2="1" y2="0"><stop stop-color="#6d634d"/><stop offset=".22" stop-color="#b19b73"/><stop offset=".47" stop-color="#d0b88a"/><stop offset=".72" stop-color="#9b825f"/><stop offset="1" stop-color="#5f5846"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#a18b64"/><stop offset="1" stop-color="#4c4b3c"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#f5dba6" stop-opacity=".75"/><stop offset="1" stop-color="#f5dba6" stop-opacity="0"/></radialGradient>
+    <pattern id="grooves" width="8" height="10" patternUnits="userSpaceOnUse"><path d="M2 0v10" stroke="#403d33" stroke-opacity=".25" stroke-width="1"/></pattern>
+    <g id="column">
+      <path d="M-32 0h64v9h-64zM-26 9h52v12h-52zM-19 21h38v322h-38zM-25 343h50v13h-50zM-34 356h68v12h-68z" fill="url(#stone)" stroke="#645742" stroke-width="1.2"/>
+      <path d="M-17 26h34v311h-34z" fill="url(#grooves)"/>
+      <path d="M-32 0c-6-12-11-18-24-23-7-3-17-1-19 6l-4 10 15 2 9-7 12 12Zm64 0c6-12 11-18 24-23 7-3 17-1 19 6l4 10-15 2-9-7-12 12Z" fill="#b8a27b" stroke="#665943" stroke-width="1.2"/>
+      <path d="M-39-20l-7-10m85 10 7-10M-13 26v309M13 26v309" stroke="#e1c79b" stroke-opacity=".65"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v780H0z"/><circle cx="1140" cy="180" r="390" fill="url(#sun)"/>
+  <path d="M0 455 90 367 178 408 316 288 460 410 604 335 715 412 830 299 925 379 1015 319 1140 389 1260 273 1440 370V610H0Z" fill="#62624d" opacity=".66"/>
+  <path d="M0 475 215 406 403 456 550 391 762 470 901 413 1100 466 1250 421 1440 448V627H0Z" fill="#8b7f60" opacity=".75"/>
+  <path d="M0 564 1440 523V780H0z" fill="url(#ground)"/>
+  <path d="M560 578 1257 522 1440 570 1440 664 601 726 454 649Z" fill="#594e3b" opacity=".7"/>
+  <path d="M581 584 1259 527 1385 563 714 633Z" fill="#beaa7e"/><path d="M581 584 714 633 714 655 581 606Z" fill="#8e7852"/><path d="M714 633 1385 563 1385 586 714 655Z" fill="#756244"/>
+  <path d="M605 610 714 655 1385 586 1410 604 714 678 575 626Z" fill="#aa9369"/><path d="M575 626 714 678 1410 604 1410 623 714 697 575 645Z" fill="#6e6046"/>
+  <g opacity=".55" transform="translate(1025 230) scale(.78)"><use href="#column"/><use href="#column" x="160"/><use href="#column" x="320"/></g>
+  <g transform="translate(730 192)"><use href="#column"/><use href="#column" x="145"/><use href="#column" x="290"/><use href="#column" x="435"/><use href="#column" x="580"/></g>
+  <g transform="translate(652 158)"><path d="M0 0h704l35 20H35z" fill="#bc986b"/><path d="M35 20h704v19H35z" fill="#746044"/><path d="M35 41h704v6H35z" fill="#d0b182"/></g>
+  <g opacity=".48" stroke="#d9b98a" fill="none"><path d="M734 646 1375 578M734 666 1397 600M734 686 1397 619"/><path d="M761 668v17m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16m40-20v16"/></g>
+  <path d="M104 780 518 651 699 711 530 780Z" fill="#78694c" opacity=".35"/><path d="M0 740 365 615 445 640 170 780H0Z" fill="#3d4237" opacity=".3"/>
+</svg>

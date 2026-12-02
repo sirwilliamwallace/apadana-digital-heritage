@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sirwilliamwallace.github.io/apadana-digital-heritage/sitemap.xml

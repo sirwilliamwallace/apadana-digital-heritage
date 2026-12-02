@@ -1,0 +1,19 @@
+/* Imperial Archive — an extension of the existing navy, ivory and gold system. */
+.imperial-archive .heritage-page-head p,.imperial-record .heritage-page-head p{max-width:720px;font-size:1.1rem;margin-bottom:0;color:inherit;opacity:.9}
+.archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-block:24px 48px}
+.archive-card{background:#f6f0e5;border:1px solid var(--line);min-width:0;display:flex;flex-direction:column}
+.archive-card>img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.archive-card .art-credit{padding:10px 22px 0}
+.archive-card-body{padding:24px;flex:1;display:flex;flex-direction:column;align-items:start}
+.archive-card-body h2{font-size:clamp(1.6rem,2.4vw,2.3rem);overflow-wrap:anywhere}
+.archive-card-body h2 a{text-decoration:none}.archive-card-body h2 a:hover{text-decoration:underline}
+.archive-card-body p{color:var(--muted)}.archive-card-body>.text-link{margin-top:auto}
+.record-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.record-narrative,.record-facts{min-width:0;overflow-wrap:anywhere}.record-narrative h2,.record-facts h2{font-size:1.7rem;margin-top:1.5em}
+.record-image{margin:0 0 32px}.record-image img{display:block;width:100%;height:auto}.record-image figcaption{color:var(--muted);font-size:.85rem;border-left:2px solid var(--gold);padding:10px 15px}
+.record-facts{background:#e9e0d1;border:1px solid var(--line);padding:clamp(20px,3vw,36px)}.record-facts dl{margin:0}.record-facts dt{font-weight:700;font-size:.73rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.record-facts dd{margin:0 0 18px}.record-facts ul{padding-left:20px}.record-facts li{margin-bottom:8px}
+.literary-note{border-left:3px solid var(--gold);padding:24px;background:#eee6d7;margin:30px 0}.literary-note p{font:1.3rem/1.6 Georgia,serif}.literary-note small{color:var(--muted)}
+.imperial-archive .content-shell .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.imperial-archive .heritage-related,.imperial-record .heritage-related{margin-bottom:48px}
+.site-nav ul{flex-wrap:wrap;justify-content:flex-end;gap:12px 20px}.site-nav{min-width:0}
+@media(max-width:900px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.record-layout{gap:30px}.site-nav ul{gap:8px 12px}}
+@media(max-width:660px){.archive-grid,.record-layout,.imperial-archive .content-shell .archive-grid{grid-template-columns:minmax(0,1fr)}.archive-card-body{padding:20px}.record-facts{padding:20px}.record-layout{padding-block:42px}.site-nav ul{display:block}}
