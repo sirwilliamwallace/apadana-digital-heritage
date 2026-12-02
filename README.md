@@ -2,7 +2,7 @@
 
 ### Rediscovering the Achaemenid Empire through technology.
 <p align="center">
-  <img src="./derafsh-e-shahbaz.png" 
+  <img src="./The_Royal_Falcon.jpg" 
        alt="Derafsh-e Shahbaz — Achaemenid imperial standard reconstruction" 
        width="650">
 </p>
