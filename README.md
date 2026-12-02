@@ -1,6 +1,3 @@
-# Parseh | Digital Heritage
-
-### Rediscovering the Achaemenid Empire through technology.
 <p align="center">
   <img src="./The_Royal_Falcon.jpg" 
        alt="Derafsh-e Shahbaz — Achaemenid imperial standard reconstruction" 
