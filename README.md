@@ -1,6 +1,21 @@
 # Parseh | Digital Heritage
 
 ### Rediscovering the Achaemenid Empire through technology.
+<p align="center">
+  <img src="./derafsh-e-shahbaz.png" 
+       alt="Derafsh-e Shahbaz — Achaemenid imperial standard reconstruction" 
+       width="650">
+</p>
+
+<h1 align="center">PARSEH | پارسه</h1>
+
+<h3 align="center">Digital Heritage</h3>
+
+<p align="center">
+  <em>Rediscovering the Achaemenid Empire through technology.</em>
+</p>
+
+---
 
 Parseh is an independent digital heritage platform dedicated to the history, architecture, material culture and civilisation of Achaemenid Persia (c. 550–330 BCE).
 
